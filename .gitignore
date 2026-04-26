@@ -1,0 +1,51 @@
+# Rust
+/target
+**/target
+Cargo.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local data
+data/
+cookies.json
+selectors.json
+
+# Excel temp files
+~$*.xlsx
+~$*.xls
+
+# Claude
+.claude/
+
+# Node modules
+node_modules/
+.codex-tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# Graphify output
+graphify-out/
+
+# Debug files
+debug_jobs.json
+
+# Build outputs
+outputs/
